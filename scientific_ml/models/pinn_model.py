@@ -1,5 +1,5 @@
 import torch
-from temperature_network import TemperatureNetwork
+from scientific_ml.models.temperature_network import TemperatureNetwork
 
 
 class PINNModel(TemperatureNetwork):
